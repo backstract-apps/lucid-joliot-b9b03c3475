@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: lucid-joliot-b9b03c3475-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: lucid-joliot-b9b03c3475
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
